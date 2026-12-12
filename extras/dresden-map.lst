@@ -1,0 +1,583 @@
+;Dresden area S-Bahn and Tram:dd
+#
+# S-Bahn
+:S1:#4D924F
+Meißen Triebischtal
+Meißen Altstadt
+Meißen
+Neusörnewitz
+Coswig
+Radebeul-Zitzschewig
+Radebeul-Kötzschenbroda
+Radebeul-Weintraube
+Radebeul Ost
+Trachau
+Pieschen
+Bischofsplatz
+Bf Neustadt
+Bf Mitte
+Freiberger Straße
+Dresden Hbf
+Strehlen
+Reick
+Dobritz
+Niedersedlitz
+Zschachwitz
+Heidenau
+Heidenau Süd
+Heidenau-Großsedlitz
+Pirna
+Obervogelgesang
+Stadt Wehlen
+Kurort Rathen
+Königstein
+Bad Schandau
+Krippen
+Schmilka-Hirschmühle
+Schöna
+:S2:#F18327
+Flughafen
+Grenzstraße
+Klotzsche
+Industriegelände
+Bf Neustadt
+Bf Mitte
+Freiberger Straße
+Dresden Hbf
+Strehlen
+Reick
+Dobritz
+Niedersedlitz
+Zschachwitz
+Heidenau
+Heidenau Süd
+Heidenau-Großsedlitz
+Pirna
+:S3:#19A4DB
+Freiberg
+Muldenhütten
+Niederbobritzsch
+Klingenberg-Colmnitz
+Edle Krone
+Tharandt
+Freital-Hainsberg West
+Freital-Hainsberg
+Freital-Deuben
+Freital-Potschappel
+Plauen
+Dresden Hbf
+:S6:#63B145
+Elsterwerda-Biehla
+Elsterwerda
+Prösen Ost
+Frauenhain
+Zabeltitz
+Großenhain Cottbusser Bf
+Priesewitz
+Niederau
+Weinböhla Hp
+Coswig
+Radebeul-Naundorf
+Niderwartha
+Cossebaude
+Stetzsch
+Kemnitz
+Cotta
+Friedrichstadt
+Dresden Hbf
+:S8:#3291A6
+Kamenz
+Bischheim-Gersdorf
+Pulsnitz
+Pulsnitz Süd
+Großröhrsdorf
+Kleinröhrsdorf
+Radeberg
+Langebrück
+Klotzsche
+Industriegelände
+Bf Neustadt
+Bf Mitte
+Freiberger Straße
+Dresden Hbf
+:1:#E4002C
+Waltherstr.
+Manitiusstr.
+Koreanischer Platz
+Bf Mitte
+Schweriner Str.
+Postplatz
+Altmarkt
+Pirnaischer Platz
+Dt. Hygiene-Museum
+Comeniusplatz
+Lipsiusstraße
+Karcherallee
+Zwinglistraße
+Liebstädter Straße
+Rauensteinstraße
+Rennplatzstraße
+Marienberger Straße
+Prof.-Ricker-Straße
+Lassallestraße
+Abzweig nach Reick
+Breitscheidstraße
+Dobritz
+Albert-Wolf-Platz
+Jacob-Winter-Platz
+Georg-Palitzsch-Straße
+Prohlis, Gleisschleife
+:2:#EB5B2D
+Betriebshof Gorbitz
+Schlehenstraße
+Kirschenstraße
+Merianplatz
+Amalie-Dietrich-Platz
+Dahlienweg
+Coventrystraße
+Hebbelplatz
+Chamissostraße
+Pennricher Straße
+Burgkstraße
+Semmelweisstraße
+Cottaer Straße
+Koreanischer Platz
+Bf Mitte
+Schweriner Straße
+Postplatz
+Altmarkt
+Pirnaischer Platz
+Dt. Hygiene-Museum
+Comeniusplatz
+Lipsiusstraße
+Karcherallee
+Zwinglistraße
+Liebstädter Straße
+Rauensteinstraße
+Rennplatzstraße
+Marienberger Straße
+Prof.-Ricker-Straße
+Lassallestraße
+Abzweig nach Reick
+Rottwerndorfer Straße
+Altleuben
+Berthold-Haupt-Straße
+Heckenweg
+Meußlitzer Straße
+Freystraße
+:3:#E5005A
+Wilder Mann
+Dorothea-Erxleben-Straße
+Hubertusplatz
+Trachenberger Platz
+Liststraße
+Großenhainer Platz
+Lößnitzstraße
+Bf Neustadt (Hansastraße)
+Bf Neustadt
+Albertplatz
+Carolaplatz
+Neustädter Markt
+Theaterplatz
+Postplatz
+Prager Straße
+Walpurgisstraße
+Dresden Hbf Nord
+Dresden Hbf
+Reichenbachstraße
+Nürnberger Platz
+Münchner Platz
+Plauen, Nöthnitzer Straße
+Cämmerswalder Straße
+Kotteweg
+Saarstraße
+Achtbeeteweg
+Coschütz
+:4:#93C355
+Weinböhla, Rathausstraße
+Gellertstraße
+Köhlerstraße
+Steinbacher Weg
+Auerstraße
+Salzstraße
+Rathaus Coswig
+Coswig Zentrum/Börse
+Radebeuler Straße
+Eisenbahnbrücke
+Gerhard-Hauptmann-Straße
+Johannisbergstraße
+Schloss Wackerbarth
+Radebeul West Flemmingstraße
+Moritzburger Straße
+Gradsteg
+Borstraße
+Dr.-Külz-Straße
+Zillerstraße
+Landesbühnen Sachsen
+Wasastraße
+Schildenstraße
+Hauptstraße
+Zinzendorfstraße
+Radebeul Ost
+Forststraße
+Kleestraße
+Trachau
+Peschelstraße
+Rankestraße
+Alttrachau
+Mickten
+Altpieschen
+Oschatzer Straße
+Alexander-Puschkin-Platz
+Alter Schlachthof
+Anton-/Leipziger Straße
+Palaisplatz
+Neustädter Markt
+Neustädter Markt A
+Theaterplatz
+Postplatz
+Prager Straße
+Walpurgisstraße
+Dresden Hbf Nord
+Gret-Palucca-Straße
+Lennéplatz
+Lennéplatz A
+Zoo
+Querallee
+Strehlen
+Wasaplatz
+Mockritzer Straße
+Hugo-Bürkner-Straße
+Cäcilienstraße
+Eugen-Bracht-Straße
+Otto-Dix-Ring
+Wieckestraße
+Lohrmannstraße
+Hülßestraße
+Altreick
+Trattendorfer Straße
+Albert-Wolf-Platz
+Jacob-Winter-Platz
+Georg-Palitzsch-Straße
+Prohlis, Gleisschleife
+:6:#FDDB00
+Wölfnitz
+Koblenzer Straße
+Malterstraße
+Bünaustraße
+Tharandter Straße
+Wernerstraße
+Cottaer Straße
+Koreanischer Platz
+Bf Mitte
+Bf Mitte A
+Kongresszentrum
+Anton-/Leipziger Straße
+Bf Neustadt
+Albertplatz
+Bautzner/Rothenburger Straße
+Rosa-Luxemburg-Platz
+Sachsenallee
+Permoserstraße
+Trinitatisplatz
+Blasewitzer/Fetscherstraße
+Augsburger Straße
+Königsheimplatz
+Lene-Glatzer-Straße
+Prellerstraße
+Schillerplatz
+Jüngststraße
+Heinrich-Schütz-Straße
+Gustav-Freytag-Straße
+Ludwig-Hartmann-Straße
+Johannisfriedhof
+Tolkewitz, Schulcampus
+Wasserwerk Tolkewitz
+Alttolkewitz
+Hermann-Seidel-Straße
+Leubener Straße
+Laibacher Straße
+Großglocknerstraße
+Friedhof Leuben
+Altleuben
+Berthold-Haupt-Straße
+Guerickestraße
+Straße des 17. Juni
+Försterlingstraße
+Niedersedlitz
+:7:#9E0234
+Pennrich, Gleisschleife
+Gompitz, Gompitzer Höhe
+Rudolf-Walther-Straße
+Altnossener Straße
+Betriebshof Gorbitz
+Schlehenstraße
+Kirschenstraße
+Merianplatz
+Amalie-Dietrich-Platz
+Julius-Vahlteich-Straße
+Koblenzer Straße
+Malterstraße
+Bünaustraße
+Tharandter Straße
+Oederaner Straße
+Florastraße
+Freiberger Straße
+Freiberger Straße A
+Schwimmhalle Freiberger Platz
+Postplatz:postplatz;Postplatz A
+Webergasse
+Budapester Straße
+Dresden Hbf
+Dresden Hbf Nord
+Walpurgisstraße
+Prager Straße
+Postplatz A:postplatz;Postplatz
+Theaterplatz
+Neustädter Markt
+Carolaplatz
+Albertplatz
+Bf Neustadt
+Bf Neustadt (Hansastraße)
+Lößnitzstraße
+Großenhainer Platz
+Friedensstraße
+Bischofsplatz
+Bischofsweg
+Tannenstraße
+Stauffenbergallee
+Heeresbäckerei
+Industriegelände
+Hellersiedlung
+Moritzburger Weg
+Infineon Süd
+Infineon Nord
+Karl-Marx-Straße
+Zur Neuen Brücke
+Käthe-Kollwitz-Platz
+Arkonastraße
+Industriepark Klotzsche
+Fuchsberg
+Hp Weixdorf Bad
+Weixdorf
+:8:#219031
+Kiefernweg
+Brunnenweg
+Festspielhaus Hellerau
+Heinrich-Tessenow-Weg
+Am Hellerrand
+Infineon Süd
+Moritzburger Weg
+Hellersiedlung
+Industriegelände
+Heeresbäckerei
+Stauffenbergallee
+Tannenstraße
+Bischofsweg
+Bischofsplatz
+Friedensstraße
+Großenhainer Platz
+Lößnitzstraße
+Bf Neustadt (Hansastraße)
+Bf Neustadt
+Albertplatz
+Bautzner/Rothenburger Straße
+Rosa-Luxemburg-Platz
+Sachsenallee
+Dürerstraße
+St.-Benno-Gymnasium
+Straßburger Platz
+Georg-Arnhold-Bad
+Lennéplatz
+Gret-Palucca-Straße
+Dresden Hbf
+Reichenbachstraße
+Nürnberger Platz
+Münchner Platz
+Plauen, Nöthnitzer Straße
+:9:#C9061A
+Riegelplatz
+Washingtonstraße
+ElbePark
+Sörnewitzer Straße
+An der Flutrinne
+Brockwitzer Straße
+Trachauer Straße
+Mickten A
+Mickten
+Altpieschen
+Oschatzer Straße
+Alexander-Puschkin-Platz
+Alter Schlachthof
+Anton-/Leipziger Straße
+Palaisplatz
+Neustädter Markt
+Neustädter Markt A
+Theaterplatz
+Postplatz
+Altmarkt
+Pirnaischer Platz
+Dt. Hygiene-Museum
+Straßburger Platz
+Krankenhaus St.-Joseph-Stift
+Fetscherplatz
+Mosenstraße
+Spenerstraße
+Bergmannstraße
+Pohlandplatz
+Gottleubaer Straße
+Emanuel-Goldberg-Platz
+Ludwig-Hartmann-Straße
+Johannisfriedhof
+Tolkewitz, Schulcampus
+Wasserwerk Tolkewitz
+Alttolkewitz
+Hermann-Seidel-Straße
+Leubener Straße
+Kronstädter Platz
+:10:#F7AE00
+Messe, Gleisschleife
+Messe
+Messering (Halle 1)
+Alberthafen
+Vorwerkstraße
+Krankenhaus Friedrichstadt
+Weißeritzstraße
+Bf Mitte
+Freiberger Straße
+Budapester Straße
+Dresden Hbf
+Gret-Palucca-Straße
+Lennéplatz
+Georg-Arnhold-Bad
+Straßburger Platz
+Ludwig-Hartmann-Straße
+Krankenhaus St.-Joseph-Stift
+Fetscherplatz
+Mosenstraße
+Spenerstraße
+Bergmannstraße
+Pohlandplatz
+Gottleubaer Straße
+Emanuel-Goldberg-Platz
+:11:#C2DDAF
+Ullersdorfer Platz
+Grundstraße
+Hegereiterstraße
+Schwimmhalle Bühlau
+Am Weißen Adler
+Plattleite
+Mordgrundbrücke
+Elbschlösser
+Wilhelminenstraße
+Angelikastraße
+Waldschlößchen
+Nordstraße
+Diakonissenkrankenhaus
+Pulsnitzer Straße
+Bautzner/Rothenburger Straße
+Albertplatz
+Bf Neustadt
+Anton-/Leipziger Straße
+Kongresszentrum
+Am Zwingerteich
+Postplatz
+Prager Straße
+Walpurgisstraße
+Dresden Hbf Nord
+Gret-Palucca-Straße
+Lennéplatz
+Lennéplatz A
+Strehlener Platz
+Zellescher Weg
+Räcknitzhöhe
+Münzmeisterstraße
+:12:#006B42
+Leutewitz
+Gottfried-Keller-Straße
+Cossebauder Straße
+Ockerwitzer Straße
+Altcotta
+Birkenhainer Straße
+Pennricher Straße
+Conertplatz
+Bünaustraße
+Tharandter Straße
+Oederaner Straße
+Florastraße
+Freiberger Straße
+Schwimmhalle Freiberger Platz
+Postplatz
+Prager Straße
+Pirnaischer Platz
+Dt. Hygiene-Museum
+Straßburger Platz
+Krankenhaus St.-Joseph-Stift
+Fetscherplatz
+Gabelsbergerstraße
+Blasewitzer/Fetscherstraße
+Augsburger Straße
+Königsheimplatz
+Lene-Glatzer-Straße
+Prellerstraße
+Schillerplatz
+Jüngststraße
+Heinrich-Schütz-Straße
+Gustav-Freytag-Straße
+Ludwig-Hartmann-Straße
+Johannisfriedhof
+Tolkewitz, Schulcampus
+:13:#FBC100
+Riegelplatz
+Washingtonstraße
+ElbePark
+Sörnewitzer Straße
+An der Flutrinne
+Brockwitzer Straße
+Trachauer Straße
+Mickten
+Altpieschen
+Rathaus Pieschen
+Bürgerstraße
+Liststraße
+Friedensstraße
+Bischofsplatz
+Bischofsweg
+Alaunplatz
+Görlitzer Straße
+Bautzner/Rothenburger Straße
+Rosa-Luxemburg-Platz
+Sachsenallee
+Dürerstraße
+St.-Benno-Gymnasium
+Straßburger Platz
+Georg-Arnhold-Bad
+Lennéplatz A
+Zoo
+Querallee
+Strehlen
+Wasaplatz
+Mockritzer Straße
+Hugo-Bürkner-Straße
+Cäcilienstraße
+Eugen-Bracht-Straße
+Otto-Dix-Ring
+Wieckestraße
+Lohrmannstraße
+Hülßestraße
+Altreick
+Trattendorfer Straße
+Albert-Wolf-Platz
+Jacob-Winter-Platz
+Georg-Palitzsch-Straße
+Prohlis, Gleisschleife
+:Kirnitzschtalbahn:#808080
+Bad Schandau Kurpark
+Bad Schandau Botanischer Garten
+Bad Schandau Waldhäus'l
+Ostrauer Mühle Zeltplatz
+Mittelndorfer Mühle
+Kirnitzschtal Forsthaus
+Kirnitzschtal Nasser Grund
+Kirnitzschtal Beuthenfall
+Lichtenhainer Wasserfall
