@@ -16,7 +16,6 @@ ok_map( Map::Tube::Dresden->new( ), {
             ok_links_bidirectional     => 1,
             ok_station_names_different => { max_allowed => 10 },
             ok_station_names_complete  => { max_allowed => 31 },
-
         } );
 
 done_testing;
